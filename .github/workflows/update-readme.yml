@@ -1,0 +1,50 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    # Daily at 00:15 UTC
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_svgs.py"
+      - "scripts/pixelta_paths.json"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+        run: python3 scripts/generate_svgs.py --login MarioFengW
+
+      - name: Commit updated SVGs if changed
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet assets/; then
+            echo "No SVG changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(profile): refresh telemetry SVGs"
+          git push
