@@ -109,6 +109,57 @@ STACK_LAYERS: list[tuple[str, str, list[str]]] = [
     ("DATABASES", "dim", ["PostgreSQL", "Supabase", "Oracle Autonomous DB", "MariaDB"]),
 ]
 
+# Shipped architectures (exact ASCII wire diagrams from Portfolio Website content.js)
+ARCHITECTURES: list[dict] = [
+    {
+        "num": "01",
+        "title": "FORGETASK",
+        "tag": "RAG / OCI",
+        "color": "core",
+        "stack": ["React", "Spring Boot", "OCI", "Docker", "Kubernetes"],
+        "lines": [
+            [("[ react ]", "node"), (" --> ", "wire w1"), ("[ java api ]", "node_hi"), (" --> ", "wire w2"), ("[ rag reports ]", "node")],
+            [("                   |", "wire w2")],
+            [("            ", "wire"), ("[ oci + ci/cd ]", "node_sub")],
+        ],
+    },
+    {
+        "num": "02",
+        "title": "IN & OUT",
+        "tag": "LOGISTICS",
+        "color": "moss",
+        "stack": ["React Native", "TypeScript", "Supabase"],
+        "lines": [
+            [("donors  ", "node_sub"), ("--\\", "wire w1")],
+            [("drivers ", "node_sub"), ("---> ", "wire w1"), ("[ live state ]", "node_hi"), (" --> ", "wire w2"), ("vehicle match", "node")],
+            [("admins  ", "node_sub"), ("--/", "wire w1")],
+        ],
+    },
+    {
+        "num": "03",
+        "title": "CONNECT THE SCHOOLS",
+        "tag": "3,000+ SCHOOLS",
+        "color": "accent",
+        "stack": ["React", "Node.js", "PostgreSQL"],
+        "lines": [
+            [("schools ", "node"), ("<--> ", "wire w1"), ("[ needs matching ]", "node_hi"), (" <--> ", "wire w2"), ("partners", "node")],
+            [("  3,000+", "metric"), ("         similarity", "wire")],
+        ],
+    },
+    {
+        "num": "04",
+        "title": "HACK2DAWN",
+        "tag": "CTF PLATFORM",
+        "color": "violet",
+        "stack": ["Next.js", "React", "TailwindCSS", "TypeScript"],
+        "lines": [
+            [("web    ", "node_sub"), ("--\\", "wire w1")],
+            [("rev    ", "node_sub"), ("---> ", "wire w1"), ("exploit", "node"), (" --> ", "wire w2"), ("{ flag }", "metric")],
+            [("crypto ", "node_sub"), ("--/", "wire w1")],
+        ],
+    },
+]
+
 
 # ---------------------------------------------------------------------------
 # Procedural ASCII Nebula helpers (exact port of portfolio/src/lib/nebula.js)
@@ -455,6 +506,127 @@ def render_stack_svg(theme_name: str) -> str:
   <line x1="150.5" y1="31" x2="150.5" y2="{total_h - 1}" stroke="{t['line']}" stroke-width="1"/>
 
 {chr(10).join(rows_svg)}
+</svg>
+"""
+
+
+# ---------------------------------------------------------------------------
+# Architectures 2x2 SVG generator (ASCII wire diagrams + animated light packets)
+# ---------------------------------------------------------------------------
+
+def render_architectures_svg(theme_name: str) -> str:
+    t = THEMES[theme_name]
+    top_h = 30
+    cell_w = 440
+    cell_h = 166
+    total_h = top_h + cell_h * 2
+
+    quad_svg: list[str] = []
+
+    for idx, arch in enumerate(ARCHITECTURES):
+        col = idx % 2
+        row = idx // 2
+        ox = col * cell_w
+        oy = top_h + row * cell_h
+        accent_col = t[arch["color"]]
+
+        # Header row: index + title on left, subtle dot + domain tag on right
+        quad_svg.append(f'  <!-- {arch["num"]} {arch["title"]} -->')
+        quad_svg.append(f'  <g transform="translate({ox}, {oy})">')
+        quad_svg.append(f'    <text x="20" y="27" class="idx" fill="{t["faint"]}">{arch["num"]}</text>')
+        quad_svg.append(f'    <text x="42" y="27" class="ptitle" fill="{t["ink"]}">{escape(arch["title"])}</text>')
+        quad_svg.append(f'    <rect x="415" y="19.5" width="5" height="5" rx="1" fill="{accent_col}"/>')
+        quad_svg.append(f'    <text x="408" y="26.5" text-anchor="end" class="ptag" fill="{accent_col}">{escape(arch["tag"])}</text>')
+
+        # Recessed ASCII diagram well
+        well_x, well_y, well_w, well_h = 20, 40, 400, 76
+        quad_svg.append(
+            f'    <rect x="{well_x}" y="{well_y}" width="{well_w}" height="{well_h}" rx="3" '
+            f'fill="{t["raised"]}" stroke="{t["line"]}" stroke-width="1"/>'
+        )
+
+        # Render syntax-colored ASCII lines centered vertically in the well
+        n_lines = len(arch["lines"])
+        line_h = 17.0
+        start_y = well_y + (well_h - (n_lines - 1) * line_h) * 0.5 + 3.5
+        for li, segments in enumerate(arch["lines"]):
+            ly = start_y + li * line_h
+            spans = []
+            for text, cls in segments:
+                # Stagger wire pulse slightly per card so all 4 don't blink in lockstep
+                c_out = f"{cls} q{idx}" if "w1" in cls or "w2" in cls else cls
+                spans.append(f'<tspan class="{c_out}">{escape(text)}</tspan>')
+            quad_svg.append(
+                f'    <text x="{well_x + 16}" y="{ly:.1f}" class="diag" xml:space="preserve">{"".join(spans)}</text>'
+            )
+
+        # Bottom stack chips
+        cx = 20.0
+        chip_y = 128.0
+        for item in arch["stack"]:
+            w = round(len(item) * 6.2 + 14.0, 1)
+            quad_svg.append(
+                f'    <rect x="{cx:.1f}" y="{chip_y:.1f}" width="{w:.1f}" height="20" rx="3" '
+                f'fill="{t["chip_bg"]}" stroke="{t["line"]}" stroke-width="1"/>'
+            )
+            quad_svg.append(
+                f'    <text x="{cx + w * 0.5:.1f}" y="{chip_y + 13.5:.1f}" text-anchor="middle" '
+                f'class="chip" fill="{t["dim"]}">{escape(item)}</text>'
+            )
+            cx += w + 6.5
+
+        quad_svg.append("  </g>")
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{total_h}" viewBox="0 0 880 {total_h}" role="img" aria-label="Selected system architectures: ForgeTask, In and Out, Connect the Schools, Hack2Dawn">
+  <title>Selected Architectures</title>
+  <style>
+    .chrome {{ font-family: {MONO_STACK}; font-size: 10.5px; letter-spacing: 0.06em; }}
+    .idx {{ font-family: {MONO_STACK}; font-size: 10px; font-weight: 600; }}
+    .ptitle {{ font-family: {MONO_STACK}; font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; }}
+    .ptag {{ font-family: {MONO_STACK}; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; }}
+    .diag {{ font-family: {MONO_STACK}; font-size: 11px; }}
+    .node {{ fill: {t['ink']}; font-weight: 500; }}
+    .node_hi {{ fill: {t['accent']}; font-weight: 600; }}
+    .node_sub {{ fill: {t['dim']}; }}
+    .wire {{ fill: {t['faint']}; }}
+    .metric {{ fill: {t['core']}; font-weight: 600; }}
+    .chip {{ font-family: {MONO_STACK}; font-size: 10px; }}
+    .w1.q0 {{ animation: wirePulse 4.4s ease-in-out 0.0s infinite; }}
+    .w2.q0 {{ animation: wirePulse 4.4s ease-in-out 0.9s infinite; }}
+    .w1.q1 {{ animation: wirePulse 4.8s ease-in-out 0.6s infinite; }}
+    .w2.q1 {{ animation: wirePulse 4.8s ease-in-out 1.5s infinite; }}
+    .w1.q2 {{ animation: wirePulse 5.2s ease-in-out 1.2s infinite; }}
+    .w2.q2 {{ animation: wirePulse 5.2s ease-in-out 2.1s infinite; }}
+    .w1.q3 {{ animation: wirePulse 4.6s ease-in-out 0.4s infinite; }}
+    .w2.q3 {{ animation: wirePulse 4.6s ease-in-out 1.3s infinite; }}
+    @keyframes wirePulse {{
+      0%, 100% {{ fill: {t['faint']}; }}
+      22% {{ fill: {t['neb_rose']}; }}
+      34% {{ fill: {t['neb_core']}; }}
+      48% {{ fill: {t['neb_rose']}; }}
+      66% {{ fill: {t['faint']}; }}
+    }}
+    @media (prefers-reduced-motion: reduce) {{
+      .w1, .w2 {{ animation: none; fill: {t['faint']}; }}
+    }}
+  </style>
+
+  <!-- Frame -->
+  <rect x="0.5" y="0.5" width="879" height="{total_h - 1}" rx="4" fill="{t['bg']}" stroke="{t['line']}" stroke-width="1"/>
+
+  <!-- Top chrome bar -->
+  <path d="M4.5 0.5 H875.5 A4 4 0 0 1 879.5 4.5 V30.5 H0.5 V4.5 A4 4 0 0 1 4.5 0.5 Z" fill="{t['void']}"/>
+  <line x1="0.5" y1="30.5" x2="879.5" y2="30.5" stroke="{t['line']}" stroke-width="1"/>
+  <text x="20" y="19" class="chrome">
+    <tspan fill="{t['violet']}">//</tspan><tspan fill="{t['ink']}"> ARCHITECTURES</tspan>
+  </text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="{t['faint']}">4 SHIPPED SYSTEMS  ·  DATAFLOW TOPOLOGIES</text>
+
+  <!-- 2x2 internal hairlines -->
+  <line x1="440.5" y1="31" x2="440.5" y2="{total_h - 1}" stroke="{t['line']}" stroke-width="1"/>
+  <line x1="0.5" y1="{top_h + cell_h + 0.5}" x2="879.5" y2="{top_h + cell_h + 0.5}" stroke="{t['line']}" stroke-width="1"/>
+
+{chr(10).join(quad_svg)}
 </svg>
 """
 
@@ -922,6 +1094,10 @@ def main() -> None:
             s_out = ASSETS_DIR / f"stack-{theme}.svg"
             s_out.write_text(render_stack_svg(theme), encoding="utf-8")
             print(f"Wrote {s_out.relative_to(ROOT)} ({s_out.stat().st_size:,} bytes)")
+
+            ar_out = ASSETS_DIR / f"architectures-{theme}.svg"
+            ar_out.write_text(render_architectures_svg(theme), encoding="utf-8")
+            print(f"Wrote {ar_out.relative_to(ROOT)} ({ar_out.stat().st_size:,} bytes)")
 
     if args.input:
         raw = json.loads(args.input.read_text(encoding="utf-8-sig"))
