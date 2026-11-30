@@ -57,35 +57,23 @@ offline:   gaming · reading · music
 
 ### `// architectures`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/JRV-XVI/oci-chatbot">ForgeTask</a></strong> &nbsp;<sub><code>React · Spring Boot · OCI · K8s</code></sub>
-      <pre>[ react ] --&gt; [ java api ] --&gt; [ rag reports ]
-                   |
-            [ oci + ci/cd ]</pre>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/JRV-XVI/in-and-out">In &amp; Out</a></strong> &nbsp;<sub><code>React Native · TypeScript · Supabase</code></sub>
-      <pre>donors  --\
-drivers ---&gt; [ live state ] --&gt; vehicle match
-admins  --/</pre>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/JRV-XVI/connect-the-schools">Connect the Schools</a></strong> &nbsp;<sub><code>React · Node.js · PostgreSQL</code></sub>
-      <pre>schools &lt;--&gt; [ needs matching ] &lt;--&gt; partners
-  3,000+         similarity</pre>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://hack.pawnguard.org">Hack2Dawn</a></strong> &nbsp;<sub><code>Next.js · TailwindCSS · TypeScript</code></sub>
-      <pre>web    --\
-rev    ---&gt; exploit --&gt; { flag }
-crypto --/</pre>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architectures-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architectures-light.svg" />
+    <img alt="Selected system architectures — ForgeTask, In &amp; Out, Connect the Schools, Hack2Dawn" src="./assets/architectures-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JRV-XVI/oci-chatbot"><code>[ 01 forgetask ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/JRV-XVI/in-and-out"><code>[ 02 in &amp; out ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/JRV-XVI/connect-the-schools"><code>[ 03 connect the schools ]</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://hack.pawnguard.org"><code>[ 04 hack2dawn ]</code></a>
+</p>
 
 ---
 
