@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Tech stack by layer">
+  <title>Tech Stack</title>
+  <style>
+    .chrome { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.06em; }
+    .cat { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; }
+    .chip { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="#f4f2ec" stroke="#d6d1c4" stroke-width="1"/>
+
+  <!-- Top chrome bar -->
+  <path d="M4.5 0.5 H875.5 A4 4 0 0 1 879.5 4.5 V30.5 H0.5 V4.5 A4 4 0 0 1 4.5 0.5 Z" fill="#e9e6dd"/>
+  <line x1="0.5" y1="30.5" x2="879.5" y2="30.5" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="20" y="19" class="chrome">
+    <tspan fill="#2f5389">//</tspan><tspan fill="#15171a"> STACK</tspan>
+  </text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TOOLCHAIN  ·  BY LAYER</text>
+
+  <!-- Subtle column separator between category and chips -->
+  <line x1="150.5" y1="31" x2="150.5" y2="235" stroke="#d6d1c4" stroke-width="1"/>
+
+  <rect x="22" y="47" width="5" height="5" rx="1" fill="#2f5389"/>
+  <text x="35" y="53.5" class="cat" fill="#4a5059">LANGUAGES</text>
+  <rect x="166.0" y="39" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="194.9" y="53.5" text-anchor="middle" class="chip" fill="#15171a">Python</text>
+  <rect x="231.9" y="39" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="274.1" y="53.5" text-anchor="middle" class="chip" fill="#15171a">TypeScript</text>
+  <rect x="324.4" y="39" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="366.6" y="53.5" text-anchor="middle" class="chip" fill="#15171a">JavaScript</text>
+  <rect x="416.9" y="39" width="44.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="439.2" y="53.5" text-anchor="middle" class="chip" fill="#15171a">Java</text>
+  <rect x="469.5" y="39" width="38.0" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="488.5" y="53.5" text-anchor="middle" class="chip" fill="#15171a">C++</text>
+  <rect x="515.5" y="39" width="38.0" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="534.5" y="53.5" text-anchor="middle" class="chip" fill="#15171a">SQL</text>
+  <rect x="561.5" y="39" width="44.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="583.8" y="53.5" text-anchor="middle" class="chip" fill="#15171a">Bash</text>
+  <rect x="614.1" y="39" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="643.1" y="53.5" text-anchor="middle" class="chip" fill="#15171a">MATLAB</text>
+  <line x1="0.5" y1="70.5" x2="879.5" y2="70.5" stroke="#d6d1c4" stroke-width="1"/>
+  <rect x="22" y="87" width="5" height="5" rx="1" fill="#8a4f06"/>
+  <text x="35" y="93.5" class="cat" fill="#4a5059">ML &amp; DATA</text>
+  <rect x="166.0" y="79" width="97.8" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="214.9" y="93.5" text-anchor="middle" class="chip" fill="#15171a">scikit-learn</text>
+  <rect x="271.8" y="79" width="51.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="297.4" y="93.5" text-anchor="middle" class="chip" fill="#15171a">NumPy</text>
+  <rect x="331.0" y="79" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="359.9" y="93.5" text-anchor="middle" class="chip" fill="#15171a">Pandas</text>
+  <rect x="396.9" y="79" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="439.1" y="93.5" text-anchor="middle" class="chip" fill="#15171a">Mask R-CNN</text>
+  <rect x="489.4" y="79" width="38.0" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="508.4" y="93.5" text-anchor="middle" class="chip" fill="#15171a">RAG</text>
+  <line x1="0.5" y1="110.5" x2="879.5" y2="110.5" stroke="#d6d1c4" stroke-width="1"/>
+  <rect x="22" y="127" width="5" height="5" rx="1" fill="#3d6b57"/>
+  <text x="35" y="133.5" class="cat" fill="#4a5059">WEB &amp; MOBILE</text>
+  <rect x="166.0" y="119" width="51.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="191.6" y="133.5" text-anchor="middle" class="chip" fill="#15171a">React</text>
+  <rect x="225.2" y="119" width="64.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="257.5" y="133.5" text-anchor="middle" class="chip" fill="#15171a">Next.js</text>
+  <rect x="297.8" y="119" width="97.8" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="346.7" y="133.5" text-anchor="middle" class="chip" fill="#15171a">React Native</text>
+  <rect x="403.6" y="119" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="432.5" y="133.5" text-anchor="middle" class="chip" fill="#15171a">Vue.js</text>
+  <rect x="469.5" y="119" width="91.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="515.1" y="133.5" text-anchor="middle" class="chip" fill="#15171a">Spring Boot</text>
+  <rect x="568.7" y="119" width="64.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="601.0" y="133.5" text-anchor="middle" class="chip" fill="#15171a">Node.js</text>
+  <rect x="641.3" y="119" width="51.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="666.9" y="133.5" text-anchor="middle" class="chip" fill="#15171a">Flask</text>
+  <line x1="0.5" y1="150.5" x2="879.5" y2="150.5" stroke="#d6d1c4" stroke-width="1"/>
+  <rect x="22" y="167" width="5" height="5" rx="1" fill="#5e4a8a"/>
+  <text x="35" y="173.5" class="cat" fill="#4a5059">CLOUD &amp; DEVOPS</text>
+  <rect x="166.0" y="159" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="194.9" y="173.5" text-anchor="middle" class="chip" fill="#15171a">Docker</text>
+  <rect x="231.9" y="159" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="274.1" y="173.5" text-anchor="middle" class="chip" fill="#15171a">Kubernetes</text>
+  <rect x="324.4" y="159" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="366.6" y="173.5" text-anchor="middle" class="chip" fill="#15171a">OCI DevOps</text>
+  <rect x="416.9" y="159" width="111.1" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="472.4" y="173.5" text-anchor="middle" class="chip" fill="#15171a">GitHub Actions</text>
+  <rect x="536.0" y="159" width="64.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="568.3" y="173.5" text-anchor="middle" class="chip" fill="#15171a">Jenkins</text>
+  <rect x="608.6" y="159" width="57.9" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="637.6" y="173.5" text-anchor="middle" class="chip" fill="#15171a">GitLab</text>
+  <rect x="674.5" y="159" width="51.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="700.1" y="173.5" text-anchor="middle" class="chip" fill="#15171a">Linux</text>
+  <line x1="0.5" y1="190.5" x2="879.5" y2="190.5" stroke="#d6d1c4" stroke-width="1"/>
+  <rect x="22" y="207" width="5" height="5" rx="1" fill="#4a5059"/>
+  <text x="35" y="213.5" class="cat" fill="#4a5059">DATABASES</text>
+  <rect x="166.0" y="199" width="84.5" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="208.2" y="213.5" text-anchor="middle" class="chip" fill="#15171a">PostgreSQL</text>
+  <rect x="258.5" y="199" width="71.2" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="294.1" y="213.5" text-anchor="middle" class="chip" fill="#15171a">Supabase</text>
+  <rect x="337.7" y="199" width="151.0" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="413.2" y="213.5" text-anchor="middle" class="chip" fill="#15171a">Oracle Autonomous DB</text>
+  <rect x="496.7" y="199" width="64.6" height="22" rx="3" fill="#ece9e0" stroke="#d6d1c4" stroke-width="1"/>
+  <text x="529.0" y="213.5" text-anchor="middle" class="chip" fill="#15171a">MariaDB</text>
+</svg>
