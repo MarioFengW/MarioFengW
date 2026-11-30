@@ -24,7 +24,7 @@
   <text x="20" y="19" class="chrome">
     <tspan fill="#8a4f06">//</tspan><tspan fill="#15171a"> TELEMETRY</tspan>
   </text>
-  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">52 WEEKS  ·  SYNCED 2026-11-30</text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 16°C CLEAR  ·  52 WEEKS  ·  SYNCED 2026-11-30</text>
 
   <!-- 4-column metric strip -->
   <g>
