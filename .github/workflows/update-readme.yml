@@ -5,6 +5,9 @@ on:
     # Daily at 00:15 UTC
     - cron: "15 0 * * *"
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
@@ -34,6 +37,7 @@ jobs:
         run: python3 scripts/generate_svgs.py --login MarioFengW
 
       - name: Commit updated SVGs if changed
+        if: github.event_name != 'pull_request'
         run: |
           if git diff --quiet assets/; then
             echo "No SVG changes to commit."
