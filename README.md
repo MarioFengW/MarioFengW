@@ -91,10 +91,11 @@ crypto --/</pre>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=MarioFengW&amp;label=visitors&amp;color=c98a3c&amp;style=flat-square" />
-    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=MarioFengW&amp;label=visitors&amp;color=7a4300&amp;style=flat-square" />
-    <img src="https://komarev.com/ghpvc/?username=MarioFengW&amp;label=visitors&amp;color=c98a3c&amp;style=flat-square" alt="Profile visitors" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/visitors-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/visitors-light.svg" />
+    <img src="./assets/visitors-dark.svg" alt="Profile visitors" />
   </picture>
+  <img src="https://komarev.com/ghpvc/?username=MarioFengW&amp;style=pixel" width="1" height="1" alt="" />
 </p>
 
 <p align="center">

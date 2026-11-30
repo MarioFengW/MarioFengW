@@ -21,6 +21,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -459,6 +460,57 @@ def render_stack_svg(theme_name: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Bespoke dual-theme Visitors pill SVG (reads live komarev.com count)
+# ---------------------------------------------------------------------------
+
+def fetch_komarev_count(login: str, fallback: int | None = None) -> int:
+    """Fetch current profile view count from komarev.com, falling back safely."""
+    url = f"https://komarev.com/ghpvc/?username={login}&style=flat-square"
+    req = urllib.request.Request(url, headers={"User-Agent": "MarioFengW-Profile-SVG-Generator"})
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            svg = resp.read().decode("utf-8", errors="replace")
+        # komarev SVG contains <text ...>907</text> (repeated twice for shadow/fg)
+        nums = re.findall(r">(\d[\d,]*)</text>", svg)
+        if nums:
+            # Subtract 1 for this script's own fetch so daily runs don't inflate views
+            val = int(nums[-1].replace(",", ""))
+            return max(1, val - 1)
+    except Exception:
+        pass
+    if fallback is not None:
+        return fallback
+    # Try reading existing rendered count from assets/visitors-dark.svg
+    existing = ASSETS_DIR / "visitors-dark.svg"
+    if existing.exists():
+        m = re.search(r'class="vnum"[^>]*>([\d,]+)</text>', existing.read_text(encoding="utf-8"))
+        if m:
+            return int(m.group(1).replace(",", ""))
+    return 0
+
+
+def render_visitors_svg(theme_name: str, count: int) -> str:
+    t = THEMES[theme_name]
+    count_str = f"{count:,}" if count > 0 else "—"
+    left_w = 104
+    right_w = max(56, len(count_str) * 8 + 26)
+    total_w = left_w + right_w
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" viewBox="0 0 {total_w} 28" role="img" aria-label="Profile visitors: {escape(count_str)}">
+  <title>Profile visitors: {escape(count_str)}</title>
+  <style>
+    .vlbl {{ font-family: {MONO_STACK}; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; }}
+    .vnum {{ font-family: {MONO_STACK}; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }}
+  </style>
+  <rect x="0.5" y="0.5" width="{total_w - 1}" height="27" rx="3" fill="{t['bg']}" stroke="{t['line']}" stroke-width="1"/>
+  <path d="M3.5 0.5 H{left_w}.5 V27.5 H3.5 A3 3 0 0 1 0.5 24.5 V3.5 A3 3 0 0 1 3.5 0.5 Z" fill="{t['void']}"/>
+  <line x1="{left_w}.5" y1="0.5" x2="{left_w}.5" y2="27.5" stroke="{t['line']}" stroke-width="1"/>
+  <text x="14" y="17.5" class="vlbl"><tspan fill="{t['accent']}">//</tspan><tspan fill="{t['faint']}"> VISITORS</tspan></text>
+  <text x="{left_w + right_w * 0.5:.1f}" y="18" text-anchor="middle" class="vnum" fill="{t['core']}">{escape(count_str)}</text>
+</svg>
+"""
+
+
+# ---------------------------------------------------------------------------
 # GitHub GraphQL stats + Open-Meteo Taipei sky + Enhanced Telemetry SVG
 # ---------------------------------------------------------------------------
 
@@ -607,9 +659,10 @@ def summarize_stats(raw: dict, weather_label: str | None = None) -> dict:
         "login": user["login"],
         "public_repos": user["repositories"]["totalCount"],
         "total_contributions": cal["totalContributions"],
-        "commits": cc["totalCommitContributions"],
+        "commits": cc["totalCommitContributions"] + cc.get("restrictedContributionsCount", 0),
         "prs": cc["totalPullRequestContributions"],
         "issues": cc["totalIssueContributions"],
+        "restricted": cc.get("restrictedContributionsCount", 0),
         "active_days": active_days,
         "current_streak": current_streak,
         "longest_streak": longest,
@@ -854,6 +907,7 @@ def main() -> None:
     parser.add_argument("--input", type=Path, default=None, help="Read GraphQL JSON from local file instead of API")
     parser.add_argument("--activity-only", action="store_true", help="Only regenerate activity-*.svg")
     parser.add_argument("--no-weather", action="store_true", help="Skip Open-Meteo Taipei weather fetch")
+    parser.add_argument("--visitors", type=int, default=None, help="Override visitor count instead of fetching komarev.com")
     args = parser.parse_args()
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
@@ -880,10 +934,15 @@ def main() -> None:
 
     weather = None if args.no_weather else fetch_taipei_weather()
     stats = summarize_stats(raw, weather_label=weather)
+    visitor_count = args.visitors if args.visitors is not None else fetch_komarev_count(args.login)
     for theme in ("dark", "light"):
         a_out = ASSETS_DIR / f"activity-{theme}.svg"
         a_out.write_text(render_activity_svg(theme, stats), encoding="utf-8")
         print(f"Wrote {a_out.relative_to(ROOT)} ({a_out.stat().st_size:,} bytes)")
+
+        v_out = ASSETS_DIR / f"visitors-{theme}.svg"
+        v_out.write_text(render_visitors_svg(theme, visitor_count), encoding="utf-8")
+        print(f"Wrote {v_out.relative_to(ROOT)} ({v_out.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
