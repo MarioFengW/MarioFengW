@@ -24,7 +24,7 @@
   <text x="20" y="19" class="chrome">
     <tspan fill="#8a4f06">//</tspan><tspan fill="#15171a"> TELEMETRY</tspan>
   </text>
-  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 15°C CLEAR  ·  52 WEEKS  ·  SYNCED 2026-11-30</text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 21°C MOSTLY CLEAR  ·  52 WEEKS  ·  SYNCED 2026-12-01</text>
 
   <!-- 4-column metric strip -->
   <g>
@@ -34,10 +34,10 @@
     <line x1="0.5" y1="96.5" x2="879.5" y2="96.5" stroke="#d6d1c4" stroke-width="1"/>
 
     <text x="24" y="52" class="klabel" fill="#5f656e">CONTRIBUTIONS (12M)</text>
-    <text x="24" y="81" class="kval" fill="#8a4f06">756</text>
+    <text x="24" y="81" class="kval" fill="#8a4f06">818</text>
 
     <text x="244" y="52" class="klabel" fill="#5f656e">COMMITS</text>
-    <text x="244" y="81" class="kval" fill="#15171a">616</text>
+    <text x="244" y="81" class="kval" fill="#15171a">678</text>
 
     <text x="464" y="52" class="klabel" fill="#5f656e">PULL REQUESTS</text>
     <text x="464" y="81" class="kval" fill="#2f5389">103</text>
@@ -235,7 +235,7 @@
     <rect x="404.8" y="128.0" width="13.0" height="12.8" rx="1.5" class="b2"/>
     <rect x="404.8" y="143.2" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="404.8" y="158.4" width="13.0" height="12.8" rx="1.5" class="b2"/>
-    <rect x="404.8" y="173.6" width="13.0" height="12.8" rx="1.5" class="b4"/>
+    <rect x="404.8" y="173.6" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="404.8" y="188.8" width="13.0" height="12.8" rx="1.5" class="b2"/>
     <rect x="404.8" y="204.0" width="13.0" height="12.8" rx="1.5" class="b1"/>
     <rect x="404.8" y="219.2" width="13.0" height="12.8" rx="1.5" class="b0"/>
@@ -404,7 +404,7 @@
     <rect x="779.2" y="143.2" width="13.0" height="12.8" rx="1.5" class="b2"/>
     <rect x="779.2" y="158.4" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="779.2" y="173.6" width="13.0" height="12.8" rx="1.5" class="b4"/>
-    <rect x="779.2" y="188.8" width="13.0" height="12.8" rx="1.5" class="b4"/>
+    <rect x="779.2" y="188.8" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="779.2" y="204.0" width="13.0" height="12.8" rx="1.5" class="b1"/>
     <rect x="779.2" y="219.2" width="13.0" height="12.8" rx="1.5" class="b2"/>
     <rect x="794.8" y="128.0" width="13.0" height="12.8" rx="1.5" class="b0"/>
@@ -429,8 +429,9 @@
     <rect x="826.0" y="204.0" width="13.0" height="12.8" rx="1.5" class="b2"/>
     <rect x="826.0" y="219.2" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="841.6" y="128.0" width="13.0" height="12.8" rx="1.5" class="b4"/>
-    <rect x="841.6" y="143.2" width="13.0" height="12.8" rx="1.5" class="b1"/>
-    <rect x="841.6" y="158.4" width="13.0" height="12.8" rx="1.5" class="b3"/>
+    <rect x="841.6" y="143.2" width="13.0" height="12.8" rx="1.5" class="b4"/>
+    <rect x="841.6" y="158.4" width="13.0" height="12.8" rx="1.5" class="b4"/>
+    <rect x="841.6" y="173.6" width="13.0" height="12.8" rx="1.5" class="b0"/>
   </g>
   <g>
     <text x="52.5" y="136.4" text-anchor="middle" class="cg f0">.</text>
@@ -597,7 +598,7 @@
     <text x="411.3" y="137.8" text-anchor="middle" class="cg f2">+</text>
     <text x="411.3" y="153.0" text-anchor="middle" class="cg f3">#</text>
     <text x="411.3" y="168.2" text-anchor="middle" class="cg f2">+</text>
-    <text x="411.3" y="183.4" text-anchor="middle" class="cg f4">@</text>
+    <text x="411.3" y="183.4" text-anchor="middle" class="cg f3">#</text>
     <text x="411.3" y="198.6" text-anchor="middle" class="cg f2">+</text>
     <text x="411.3" y="213.8" text-anchor="middle" class="cg f1">:</text>
     <text x="411.3" y="227.6" text-anchor="middle" class="cg f0">.</text>
@@ -766,7 +767,7 @@
     <text x="785.7" y="153.0" text-anchor="middle" class="cg f2">+</text>
     <text x="785.7" y="168.2" text-anchor="middle" class="cg f3">#</text>
     <text x="785.7" y="183.4" text-anchor="middle" class="cg f4">@</text>
-    <text x="785.7" y="198.6" text-anchor="middle" class="cg f4">@</text>
+    <text x="785.7" y="198.6" text-anchor="middle" class="cg f3">#</text>
     <text x="785.7" y="213.8" text-anchor="middle" class="cg f1">:</text>
     <text x="785.7" y="229.0" text-anchor="middle" class="cg f2">+</text>
     <text x="801.3" y="136.4" text-anchor="middle" class="cg f0">.</text>
@@ -791,8 +792,9 @@
     <text x="832.5" y="213.8" text-anchor="middle" class="cg f2">+</text>
     <text x="832.5" y="229.0" text-anchor="middle" class="cg f3">#</text>
     <text x="848.1" y="137.8" text-anchor="middle" class="cg f4">@</text>
-    <text x="848.1" y="153.0" text-anchor="middle" class="cg f1">:</text>
-    <text x="848.1" y="168.2" text-anchor="middle" class="cg f3">#</text>
+    <text x="848.1" y="153.0" text-anchor="middle" class="cg f4">@</text>
+    <text x="848.1" y="168.2" text-anchor="middle" class="cg f4">@</text>
+    <text x="848.1" y="182.0" text-anchor="middle" class="cg f0">.</text>
   </g>
 
   <!-- Streak + legend row -->
@@ -817,14 +819,14 @@
   <!-- Weekly shipping cadence strip -->
   <line x1="0.5" y1="264.5" x2="879.5" y2="264.5" stroke="#d6d1c4" stroke-width="1"/>
   <text x="24" y="279" class="klabel" fill="#5f656e">WEEKLY CADENCE</text>
-  <text x="856" y="279" text-anchor="end" class="klabel" fill="#5f656e">PEAK DAY: <tspan fill="#8a4f06">WED</tspan>  ·  PEAK MONTH: <tspan fill="#4a5059">NOV 2026 (399)</tspan></text>
+  <text x="856" y="279" text-anchor="end" class="klabel" fill="#5f656e">PEAK DAY: <tspan fill="#8a4f06">TUE</tspan>  ·  PEAK MONTH: <tspan fill="#4a5059">NOV 2026 (429)</tspan></text>
   <g>
-    <text x="24.0" y="294" class="rhythm"><tspan fill="#5f656e">MON</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059"> 11%</tspan></text>
-    <text x="143.5" y="294" class="rhythm"><tspan fill="#5f656e">TUE</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">######</tspan><tspan fill="#b5b0a3">.]</tspan><tspan fill="#4a5059"> 18%</tspan></text>
-    <text x="263.0" y="294" class="rhythm"><tspan fill="#15171a">WED</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#8a4f06">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 21%</tspan></text>
-    <text x="382.5" y="294" class="rhythm"><tspan fill="#5f656e">THU</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 21%</tspan></text>
-    <text x="502.0" y="294" class="rhythm"><tspan fill="#5f656e">FRI</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">##</tspan><tspan fill="#b5b0a3">.....]</tspan><tspan fill="#4a5059">  7%</tspan></text>
+    <text x="24.0" y="294" class="rhythm"><tspan fill="#5f656e">MON</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">#####</tspan><tspan fill="#b5b0a3">..]</tspan><tspan fill="#4a5059"> 14%</tspan></text>
+    <text x="143.5" y="294" class="rhythm"><tspan fill="#15171a">TUE</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#8a4f06">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 21%</tspan></text>
+    <text x="263.0" y="294" class="rhythm"><tspan fill="#5f656e">WED</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 20%</tspan></text>
+    <text x="382.5" y="294" class="rhythm"><tspan fill="#5f656e">THU</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 20%</tspan></text>
+    <text x="502.0" y="294" class="rhythm"><tspan fill="#5f656e">FRI</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">##</tspan><tspan fill="#b5b0a3">.....]</tspan><tspan fill="#4a5059">  6%</tspan></text>
     <text x="621.5" y="294" class="rhythm"><tspan fill="#5f656e">SAT</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059"> 10%</tspan></text>
-    <text x="741.0" y="294" class="rhythm"><tspan fill="#5f656e">SUN</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">####</tspan><tspan fill="#b5b0a3">...]</tspan><tspan fill="#4a5059"> 11%</tspan></text>
+    <text x="741.0" y="294" class="rhythm"><tspan fill="#5f656e">SUN</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059"> 10%</tspan></text>
   </g>
 </svg>
