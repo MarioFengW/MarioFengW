@@ -24,7 +24,7 @@
   <text x="20" y="19" class="chrome">
     <tspan fill="#8a4f06">//</tspan><tspan fill="#15171a"> TELEMETRY</tspan>
   </text>
-  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 21°C OVERCAST  ·  52 WEEKS  ·  SYNCED 2026-12-09</text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 19°C DRIZZLE  ·  52 WEEKS  ·  SYNCED 2026-12-10</text>
 
   <!-- 4-column metric strip -->
   <g>
@@ -433,6 +433,7 @@
     <rect x="841.6" y="143.2" width="13.0" height="12.8" rx="1.5" class="b4"/>
     <rect x="841.6" y="158.4" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="841.6" y="173.6" width="13.0" height="12.8" rx="1.5" class="b3"/>
+    <rect x="841.6" y="188.8" width="13.0" height="12.8" rx="1.5" class="b0"/>
   </g>
   <g>
     <text x="52.5" y="136.4" text-anchor="middle" class="cg f0">.</text>
@@ -796,6 +797,7 @@
     <text x="848.1" y="153.0" text-anchor="middle" class="cg f4">@</text>
     <text x="848.1" y="168.2" text-anchor="middle" class="cg f3">#</text>
     <text x="848.1" y="183.4" text-anchor="middle" class="cg f3">#</text>
+    <text x="848.1" y="197.2" text-anchor="middle" class="cg f0">.</text>
   </g>
 
   <!-- Streak + legend row -->
