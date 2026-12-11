@@ -24,7 +24,7 @@
   <text x="20" y="19" class="chrome">
     <tspan fill="#8a4f06">//</tspan><tspan fill="#15171a"> TELEMETRY</tspan>
   </text>
-  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 19°C DRIZZLE  ·  52 WEEKS  ·  SYNCED 2026-12-10</text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 20°C OVERCAST  ·  52 WEEKS  ·  SYNCED 2026-12-11</text>
 
   <!-- 4-column metric strip -->
   <g>
@@ -34,10 +34,10 @@
     <line x1="0.5" y1="96.5" x2="879.5" y2="96.5" stroke="#d6d1c4" stroke-width="1"/>
 
     <text x="24" y="52" class="klabel" fill="#5f656e">CONTRIBUTIONS (12M)</text>
-    <text x="24" y="81" class="kval" fill="#8a4f06">964</text>
+    <text x="24" y="81" class="kval" fill="#8a4f06">972</text>
 
     <text x="244" y="52" class="klabel" fill="#5f656e">COMMITS</text>
-    <text x="244" y="81" class="kval" fill="#15171a">822</text>
+    <text x="244" y="81" class="kval" fill="#15171a">830</text>
 
     <text x="464" y="52" class="klabel" fill="#5f656e">PULL REQUESTS</text>
     <text x="464" y="81" class="kval" fill="#2f5389">106</text>
@@ -433,7 +433,8 @@
     <rect x="841.6" y="143.2" width="13.0" height="12.8" rx="1.5" class="b4"/>
     <rect x="841.6" y="158.4" width="13.0" height="12.8" rx="1.5" class="b3"/>
     <rect x="841.6" y="173.6" width="13.0" height="12.8" rx="1.5" class="b3"/>
-    <rect x="841.6" y="188.8" width="13.0" height="12.8" rx="1.5" class="b0"/>
+    <rect x="841.6" y="188.8" width="13.0" height="12.8" rx="1.5" class="b2"/>
+    <rect x="841.6" y="204.0" width="13.0" height="12.8" rx="1.5" class="b2"/>
   </g>
   <g>
     <text x="52.5" y="136.4" text-anchor="middle" class="cg f0">.</text>
@@ -797,12 +798,13 @@
     <text x="848.1" y="153.0" text-anchor="middle" class="cg f4">@</text>
     <text x="848.1" y="168.2" text-anchor="middle" class="cg f3">#</text>
     <text x="848.1" y="183.4" text-anchor="middle" class="cg f3">#</text>
-    <text x="848.1" y="197.2" text-anchor="middle" class="cg f0">.</text>
+    <text x="848.1" y="198.6" text-anchor="middle" class="cg f2">+</text>
+    <text x="848.1" y="213.8" text-anchor="middle" class="cg f2">+</text>
   </g>
 
   <!-- Streak + legend row -->
   <text x="24" y="251" class="foot">
-    <tspan fill="#5f656e">streak: </tspan><tspan fill="#15171a">31d</tspan><tspan fill="#5f656e"> current  ·  </tspan><tspan fill="#8a4f06">31d</tspan><tspan fill="#5f656e"> longest  ·  </tspan><tspan fill="#4a5059">106 active days</tspan>
+    <tspan fill="#5f656e">streak: </tspan><tspan fill="#15171a">33d</tspan><tspan fill="#5f656e"> current  ·  </tspan><tspan fill="#8a4f06">33d</tspan><tspan fill="#5f656e"> longest  ·  </tspan><tspan fill="#4a5059">108 active days</tspan>
   </text>
   <g>
     <text x="712.0" y="251" text-anchor="end" class="foot" fill="#5f656e">less</text>
@@ -827,7 +829,7 @@
     <text x="24.0" y="294" class="rhythm"><tspan fill="#5f656e">MON</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">####</tspan><tspan fill="#b5b0a3">...]</tspan><tspan fill="#4a5059"> 14%</tspan></text>
     <text x="143.5" y="294" class="rhythm"><tspan fill="#5f656e">TUE</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">######</tspan><tspan fill="#b5b0a3">.]</tspan><tspan fill="#4a5059"> 20%</tspan></text>
     <text x="263.0" y="294" class="rhythm"><tspan fill="#15171a">WED</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#8a4f06">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 22%</tspan></text>
-    <text x="382.5" y="294" class="rhythm"><tspan fill="#5f656e">THU</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">#####</tspan><tspan fill="#b5b0a3">..]</tspan><tspan fill="#4a5059"> 17%</tspan></text>
+    <text x="382.5" y="294" class="rhythm"><tspan fill="#5f656e">THU</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">######</tspan><tspan fill="#b5b0a3">.]</tspan><tspan fill="#4a5059"> 18%</tspan></text>
     <text x="502.0" y="294" class="rhythm"><tspan fill="#5f656e">FRI</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059">  8%</tspan></text>
     <text x="621.5" y="294" class="rhythm"><tspan fill="#5f656e">SAT</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059">  8%</tspan></text>
     <text x="741.0" y="294" class="rhythm"><tspan fill="#5f656e">SUN</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059"> 10%</tspan></text>
