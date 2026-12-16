@@ -24,7 +24,7 @@
   <text x="20" y="19" class="chrome">
     <tspan fill="#8a4f06">//</tspan><tspan fill="#15171a"> TELEMETRY</tspan>
   </text>
-  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 18°C OVERCAST  ·  52 WEEKS  ·  SYNCED 2026-12-15</text>
+  <text x="860" y="19" text-anchor="end" class="chrome" fill="#5f656e">TPE 19°C MOSTLY CLEAR  ·  52 WEEKS  ·  SYNCED 2026-12-16</text>
 
   <!-- 4-column metric strip -->
   <g>
@@ -34,10 +34,10 @@
     <line x1="0.5" y1="96.5" x2="879.5" y2="96.5" stroke="#d6d1c4" stroke-width="1"/>
 
     <text x="24" y="52" class="klabel" fill="#5f656e">CONTRIBUTIONS (12M)</text>
-    <text x="24" y="81" class="kval" fill="#8a4f06">1,123</text>
+    <text x="24" y="81" class="kval" fill="#8a4f06">1,130</text>
 
     <text x="244" y="52" class="klabel" fill="#5f656e">COMMITS</text>
-    <text x="244" y="81" class="kval" fill="#15171a">981</text>
+    <text x="244" y="81" class="kval" fill="#15171a">988</text>
 
     <text x="464" y="52" class="klabel" fill="#5f656e">PULL REQUESTS</text>
     <text x="464" y="81" class="kval" fill="#2f5389">106</text>
@@ -823,7 +823,7 @@
   <g>
     <text x="24.0" y="294" class="rhythm"><tspan fill="#5f656e">MON</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">####</tspan><tspan fill="#b5b0a3">...]</tspan><tspan fill="#4a5059"> 13%</tspan></text>
     <text x="143.5" y="294" class="rhythm"><tspan fill="#5f656e">TUE</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">######</tspan><tspan fill="#b5b0a3">.]</tspan><tspan fill="#4a5059"> 19%</tspan></text>
-    <text x="263.0" y="294" class="rhythm"><tspan fill="#15171a">WED</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#8a4f06">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 21%</tspan></text>
+    <text x="263.0" y="294" class="rhythm"><tspan fill="#15171a">WED</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#8a4f06">#######</tspan><tspan fill="#b5b0a3">]</tspan><tspan fill="#4a5059"> 22%</tspan></text>
     <text x="382.5" y="294" class="rhythm"><tspan fill="#5f656e">THU</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">######</tspan><tspan fill="#b5b0a3">.]</tspan><tspan fill="#4a5059"> 18%</tspan></text>
     <text x="502.0" y="294" class="rhythm"><tspan fill="#5f656e">FRI</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059">  8%</tspan></text>
     <text x="621.5" y="294" class="rhythm"><tspan fill="#5f656e">SAT</tspan><tspan fill="#b5b0a3"> [</tspan><tspan fill="#2f5389">###</tspan><tspan fill="#b5b0a3">....]</tspan><tspan fill="#4a5059"> 10%</tspan></text>
