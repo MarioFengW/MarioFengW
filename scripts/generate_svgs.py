@@ -7,7 +7,7 @@ Outputs:
   assets/banner-{dark,light}.svg   — Pixelta hero + pure FBM ASCII nebula field
   assets/stack-{dark,light}.svg    — Terminal tech stack matrix by layer
   assets/activity-{dark,light}.svg — Live GitHub telemetry, 52-week ASCII field,
-                                     day-of-week rhythm, and optional Taipei sky
+                                     day-of-week rhythm, and optional Guadalajara sky
 
 Usage:
   python scripts/generate_svgs.py --input path/to/gh_stats.json
@@ -412,7 +412,7 @@ def render_banner_svg(theme_name: str, pixelta: dict) -> str:
     <text x="20" y="19" class="chrome">
       <tspan fill="{t['accent']}">$</tspan><tspan fill="{t['ink']}"> mario@github</tspan><tspan fill="{t['dim']}"> ~</tspan>
     </text>
-    <text x="860" y="19" text-anchor="end" class="chrome" fill="{t['faint']}">GDL -&gt; TPE  //  NEBULA FIELD</text>
+    <text x="860" y="19" text-anchor="end" class="chrome" fill="{t['faint']}">GUADALAJARA, MX  //  NEBULA FIELD</text>
 
     <!-- Pure Portfolio ASCII Nebula -->
     <g aria-hidden="true">
@@ -683,7 +683,7 @@ def render_visitors_svg(theme_name: str, count: int) -> str:
 
 
 # ---------------------------------------------------------------------------
-# GitHub GraphQL stats + Open-Meteo Taipei sky + Enhanced Telemetry SVG
+# GitHub GraphQL stats + Open-Meteo Guadalajara sky + Enhanced Telemetry SVG
 # ---------------------------------------------------------------------------
 
 GRAPHQL_QUERY = """
@@ -733,12 +733,12 @@ WMO_CONDITIONS = {
 }
 
 
-def fetch_taipei_weather() -> str | None:
-    """Fetch live Taipei sky condition from Open-Meteo (same endpoint as portfolio & vault)."""
+def fetch_guadalajara_weather() -> str | None:
+    """Fetch live Guadalajara sky condition from Open-Meteo (same endpoint as portfolio & vault)."""
     url = (
         "https://api.open-meteo.com/v1/forecast"
-        "?latitude=25.033&longitude=121.5654"
-        "&current=temperature_2m,weather_code&timezone=Asia%2FTaipei"
+        "?latitude=20.6597&longitude=-103.3496"
+        "&current=temperature_2m,weather_code&timezone=America%2FMexico_City"
     )
     req = urllib.request.Request(url, headers={"User-Agent": "MarioFengW-Profile-SVG-Generator"})
     try:
@@ -750,7 +750,7 @@ def fetch_taipei_weather() -> str | None:
         if temp is None:
             return None
         cond = WMO_CONDITIONS.get(code, "cloudy" if code > 0 else "clear")
-        return f"TPE {round(float(temp))}°C {cond}"
+        return f"GDL {round(float(temp))}°C {cond}"
     except Exception:
         return None
 
@@ -1078,7 +1078,7 @@ def main() -> None:
     parser.add_argument("--login", default="MarioFengW", help="GitHub username")
     parser.add_argument("--input", type=Path, default=None, help="Read GraphQL JSON from local file instead of API")
     parser.add_argument("--activity-only", action="store_true", help="Only regenerate activity-*.svg")
-    parser.add_argument("--no-weather", action="store_true", help="Skip Open-Meteo Taipei weather fetch")
+    parser.add_argument("--no-weather", action="store_true", help="Skip Open-Meteo Guadalajara weather fetch")
     parser.add_argument("--visitors", type=int, default=None, help="Override visitor count instead of fetching komarev.com")
     args = parser.parse_args()
 
@@ -1108,7 +1108,7 @@ def main() -> None:
             sys.exit(1)
         raw = fetch_github_stats(args.login, token)
 
-    weather = None if args.no_weather else fetch_taipei_weather()
+    weather = None if args.no_weather else fetch_guadalajara_weather()
     stats = summarize_stats(raw, weather_label=weather)
     visitor_count = args.visitors if args.visitors is not None else fetch_komarev_count(args.login)
     for theme in ("dark", "light"):

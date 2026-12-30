@@ -23,7 +23,7 @@
 ### `// now`
 
 ```yaml
-location:  Taipei, TW (from Guadalajara, MX)
+location:  Guadalajara, MX
 building:  MultiView IoT intrusion detection · local multi-agent second brain
 exploring: hybrid retrieval · parallel GPU systems · cloud-native pipelines
 offline:   gaming · reading · music
@@ -87,5 +87,5 @@ offline:   gaming · reading · music
 </p>
 
 <p align="center">
-  <sub><code>guadalajara, mx -&gt; taipei, tw</code> &nbsp;&middot;&nbsp; <a href="https://mariofengw.github.io"><code>mariofengw.github.io</code></a></sub>
+  <sub><code>guadalajara, mx</code> &nbsp;&middot;&nbsp; <a href="https://mariofengw.github.io"><code>mariofengw.github.io</code></a></sub>
 </p>
