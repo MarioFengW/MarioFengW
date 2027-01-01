@@ -12,8 +12,7 @@ on:
     branches:
       - main
     paths:
-      - "scripts/generate_svgs.py"
-      - "scripts/pixelta_paths.json"
+      - "scripts/generate_activity.py"
       - ".github/workflows/update-readme.yml"
 
 permissions:
@@ -31,10 +30,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate profile SVGs
+      - name: Draw the activity
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
-        run: python3 scripts/generate_svgs.py --login MarioFengW
+        run: python3 scripts/generate_activity.py --login MarioFengW
 
       - name: Commit updated SVGs if changed
         if: github.event_name != 'pull_request'

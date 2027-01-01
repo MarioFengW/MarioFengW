@@ -1,10 +1,11 @@
 <p align="center">
   <a href="https://mariofengw.github.io" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Mario Feng Wu — AI/ML, full-stack, cloud" src="./assets/banner-dark.svg" width="100%" />
-    </picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/light/opening-phone.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/dark/opening-phone.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/opening.svg" />
+  <img alt="Mario Feng Wu. Computer Science student and AI/ML engineer" src="./assets/dark/opening.svg" width="100%" />
+</picture>
   </a>
 </p>
 
@@ -20,49 +21,54 @@
 
 ---
 
-### `// now`
-
-```yaml
-location:  Guadalajara, MX
-building:  MultiView IoT intrusion detection · local multi-agent second brain
-exploring: hybrid retrieval · parallel GPU systems · cloud-native pipelines
-offline:   gaming · reading · music
-```
-
----
-
-### `// stack`
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/title-now.svg" /><img alt="// now" src="./assets/dark/title-now.svg" height="44" /></picture></h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Tech stack by layer" src="./assets/stack-dark.svg" width="100%" />
-  </picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/light/now-phone.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/dark/now-phone.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/now.svg" />
+  <img alt="location: Guadalajara, MX; building: MultiView IoT intrusion detection · local multi-agent second brain; exploring: hybrid retrieval · parallel GPU systems · cloud-native pipelines; offline: gaming · reading · music" src="./assets/dark/now.svg" width="100%" />
+</picture>
 </p>
 
 ---
 
-### `// telemetry`
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/title-stack.svg" /><img alt="// stack" src="./assets/dark/title-stack.svg" height="44" /></picture></h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-    <img alt="GitHub activity telemetry — 52-week ASCII contribution field and weekly cadence" src="./assets/activity-dark.svg" width="100%" />
-  </picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/light/stack-phone.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/dark/stack-phone.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/stack.svg" />
+  <img alt="Tech stack by layer" src="./assets/dark/stack.svg" width="100%" />
+</picture>
 </p>
 
 ---
 
-### `// architectures`
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/title-telemetry.svg" /><img alt="// telemetry" src="./assets/dark/title-telemetry.svg" height="44" /></picture></h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/architectures-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/architectures-light.svg" />
-    <img alt="Selected system architectures — ForgeTask, In &amp; Out, Connect the Schools, Hack2Dawn" src="./assets/architectures-dark.svg" width="100%" />
-  </picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/light/telemetry-phone.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/dark/telemetry-phone.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry.svg" />
+  <img alt="GitHub activity of the last 52 weeks, one square per day, with the totals" src="./assets/dark/telemetry.svg" width="100%" />
+</picture>
+</p>
+
+---
+
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/title-architectures.svg" /><img alt="// architectures" src="./assets/dark/title-architectures.svg" height="44" /></picture></h3>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/light/architectures-phone.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/dark/architectures-phone.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/architectures.svg" />
+  <img alt="Selected system architectures: ForgeTask, In &amp; Out, Connect the Schools, Hack2Dawn" src="./assets/dark/architectures.svg" width="100%" />
+</picture>
 </p>
 
 <p align="center">
@@ -78,11 +84,10 @@ offline:   gaming · reading · music
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/visitors-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/visitors-light.svg" />
-    <img src="./assets/visitors-dark.svg" alt="Profile visitors" />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/visitors.svg" />
+  <img alt="Profile visitors" src="./assets/dark/visitors.svg" height="36" />
+</picture>
   <img src="https://komarev.com/ghpvc/?username=MarioFengW&amp;style=pixel" width="1" height="1" alt="" />
 </p>
 
